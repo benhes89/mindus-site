@@ -32,7 +32,7 @@ a{color:inherit;text-decoration-color:var(--gold);text-decoration-thickness:2px;
 .btn.solid{background:var(--gold);color:var(--ink);border-color:var(--gold)}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .src{font-size:14px;color:var(--mute)}
-.red{background:var(--rust) url(img/rust.svg) center/cover;color:var(--paper)}
+.red{background:#4E2A23 url(img/rust.svg) center/cover;color:var(--paper)}
 .red .src{color:var(--soft)}
 .ink{background:var(--ink);color:var(--paper)}
 .draft{background:var(--ink);color:var(--gold);text-align:center;font-weight:700;font-size:14px;padding:8px 16px}
@@ -49,13 +49,14 @@ a{color:inherit;text-decoration-color:var(--gold);text-decoration-thickness:2px;
 .hero .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero img{width:100%;max-width:440px;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 14px 26px rgba(43,7,3,.45))}
 .hero .it{color:var(--gold)}
-.hero h1{font-size:clamp(36px,5vw,60px);text-transform:uppercase}
+.hero h1{font-size:clamp(36px,5vw,60px);text-transform:uppercase;color:#FFF7D6;text-shadow:0 0 2px #fff,0 0 10px rgba(255,226,64,.85),0 0 26px rgba(255,214,0,.55),0 0 48px rgba(255,190,0,.3)}
+.neon{color:#FFE95A!important;text-shadow:0 0 2px #fffbe0,0 0 10px rgba(255,226,64,.8),0 0 24px rgba(255,214,0,.5)}
 .clocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:26px 0 22px}
 .clk{background:rgba(43,7,3,.55);border-top:4px solid var(--gold);padding:14px 16px 12px;box-shadow:0 10px 22px rgba(43,7,3,.35)}
 .clk h3{font-size:15px;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
 .clk .n{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:6px;text-align:center}
 .clk b{display:block;font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:clamp(26px,3.4vw,42px);line-height:1;color:var(--paper);font-variant-numeric:tabular-nums}
-.clk .n div:first-child b{color:var(--gold)}
+.clk .n div:first-child b{color:#FFE95A;text-shadow:0 0 2px #fffbe0,0 0 10px rgba(255,226,64,.8),0 0 22px rgba(255,214,0,.45)}
 .clk span{font-size:12px;color:var(--soft)}
 .clk p{font-size:13px;color:var(--soft);margin:10px 0 0}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
@@ -97,7 +98,7 @@ a{color:inherit;text-decoration-color:var(--gold);text-decoration-thickness:2px;
 .record h2 em{font-style:normal;color:var(--gold)}
 .record .intro{color:var(--soft);margin-top:14px}
 .quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
-blockquote{margin:0;background:var(--rust) url(img/rust.svg) center/cover;border-left:6px solid var(--gold);padding:22px 24px}
+blockquote{margin:0;background:#4E2A23 url(img/rust.svg) center/cover;border-left:6px solid var(--gold);padding:22px 24px}
 blockquote p{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(24px,2.8vw,32px);line-height:1.2;color:var(--gold)}
 blockquote footer{font-size:15px;color:var(--soft)}
 @media(max-width:760px){.quotes{grid-template-columns:minmax(0,1fr)}}
@@ -125,7 +126,7 @@ blockquote footer{font-size:15px;color:var(--soft)}
 <div class="wrap">
 <img src="img/logo-square-t.png" alt="Don't mind us: the word DON'T crossed out in gold above MIND US, its letters filled with pictures of the businesses at Caxton Works">
 <div>
-<p class="it say">Ever so sorry to interrupt.</p>
+<p class="it say neon">Ever so sorry to interrupt.</p>
 <h1>13 businesses at Caxton Works. Shut out overnight. Still waiting.</h1>
 <div class="clocks" id="clocks"></div>
 <div class="cta"><a class="btn solid" href="#board">What's new</a><a class="btn" href="#who">Who we are</a></div>

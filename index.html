@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Don't mind us</title>
+<meta name="claude:search" content="The campaign website for the independent businesses at Caxton Works, Canning Town, shut since the Royal Gateway evacuations in October 2026. Two live clocks count the time since the North and South blocks were evacuated, followed by a notice board of the latest updates, key facts, who the businesses are, what was said in Parliament and press coverage. Deep red rusted steel, gold strike-through branding and an overly polite tone, like a protest notice board that apologises.">
+<meta name="description" content="13 independent businesses at Caxton Works, Canning Town, have been shut since the Royal Gateway evacuations of October 2026. Ever so sorry to interrupt.">
+<meta property="og:title" content="Don't mind us: the business people at Caxton">
+<meta property="og:description" content="13 businesses. Shut out overnight. Still waiting.">
+<link rel="icon" href="img/strike-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&family=Fraunces:ital,opsz,wght@1,9..144,600..800&display=swap">
+<style>
+/* Layout B, the notice board. Deep red (#790E04) as on the 4 Dec draft, never darkened.
+   Rust texture is an SVG (sharp at any size). Public sources only. */
+:root{color-scheme:light;--rust:#790E04;--paper:#FFE9C8;--gold:#F6A500;--ink:#2B0703;--soft:#F3CDB9;--mute:#6B3A2A;--card:#FFF4E2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.02;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,48px);text-transform:uppercase}
+p{margin:0 0 14px;max-width:68ch}
+.it{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:700}
+.say{font-size:clamp(21px,2.4vw,27px);margin:0 0 8px}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px);position:relative}
+.wrap{max-width:1240px;margin:0 auto;position:relative}
+.k{position:relative;display:inline-block}
+.k::after{content:"";position:absolute;left:-.06em;right:-.06em;top:46%;height:.14em;background:var(--gold);transform:rotate(-2deg);clip-path:polygon(0 30%,4% 6%,9% 22%,15% 2%,22% 18%,30% 0,38% 16%,46% 4%,54% 20%,62% 3%,70% 17%,78% 5%,86% 21%,93% 4%,100% 24%,100% 78%,94% 96%,86% 82%,78% 99%,70% 84%,62% 97%,54% 82%,46% 98%,38% 85%,30% 96%,22% 82%,14% 98%,7% 84%,0 70%)}
+a{color:inherit;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;font:inherit;font-weight:700;text-decoration:none;border:2px solid currentColor;background:none;color:inherit;cursor:pointer}
+.btn.solid{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.src{font-size:14px;color:var(--mute)}
+.red{background:var(--rust) url(img/rust.svg) center/cover;color:var(--paper)}
+.red .src{color:var(--soft)}
+.ink{background:var(--ink);color:var(--paper)}
+.draft{background:var(--ink);color:var(--gold);text-align:center;font-weight:700;font-size:14px;padding:8px 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.top{position:sticky;top:0;z-index:5;box-shadow:0 2px 0 var(--gold)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding:8px max(5vw,16px)}
+.top img{width:44px;height:44px;object-fit:contain}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700}
+.top nav{display:flex;flex-wrap:wrap;gap:2px 20px;font-weight:600;font-size:15px}
+.top nav a{text-decoration:none;padding:8px 0}
+.top nav a:hover{color:var(--gold)}
+
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero img{width:100%;max-width:440px;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 14px 26px rgba(43,7,3,.45))}
+.hero .it{color:var(--gold)}
+.hero h1{font-size:clamp(36px,5vw,60px);text-transform:uppercase}
+.clocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:26px 0 22px}
+.clk{background:rgba(43,7,3,.55);border-top:4px solid var(--gold);padding:14px 16px 12px;box-shadow:0 10px 22px rgba(43,7,3,.35)}
+.clk h3{font-size:15px;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+.clk .n{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:6px;text-align:center}
+.clk b{display:block;font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:clamp(26px,3.4vw,42px);line-height:1;color:var(--paper);font-variant-numeric:tabular-nums}
+.clk .n div:first-child b{color:var(--gold)}
+.clk span{font-size:12px;color:var(--soft)}
+.clk p{font-size:13px;color:var(--soft);margin:10px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero img{max-width:300px;margin:0 auto}}
+@media(max-width:560px){.clocks{grid-template-columns:minmax(0,1fr)}}
+
+.strap{background:var(--gold);color:var(--ink);text-align:center;padding:18px 16px;box-shadow:inset 0 -6px 0 rgba(43,7,3,.12)}
+.strap p{margin:0 auto;max-width:none;font-family:"Archivo Black",Impact,sans-serif;font-size:clamp(22px,3.4vw,40px);text-transform:uppercase;line-height:1.05}
+
+.board .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.board h2,.board .it{color:var(--rust)}
+.pins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px;margin-top:30px}
+.pin{background:var(--card);padding:18px 20px 16px;position:relative;box-shadow:0 2px 0 rgba(43,7,3,.08),0 12px 24px rgba(121,14,4,.14);border-top:6px solid var(--rust)}
+.pin:nth-child(odd){transform:rotate(-.5deg)}.pin:nth-child(even){transform:rotate(.4deg)}
+.pin::before{content:"";position:absolute;top:-13px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--gold);box-shadow:0 2px 3px rgba(0,0,0,.3)}
+.pin.lead{grid-column:1/-1;border-top-color:var(--gold)}
+.pin.lead p.t{font-size:20px}
+.tag{display:inline-block;font-size:12px;font-weight:700;background:var(--rust);color:var(--paper);padding:2px 8px;margin-bottom:8px}
+.pin time{display:block;font-family:"Archivo Black",Impact,sans-serif;color:var(--rust);font-size:15px}
+.pin p.t{margin:6px 0 8px;font-weight:600}
+.older{list-style:none;margin:26px 0 0;padding:0;border-top:2px solid var(--rust)}
+.older li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 16px;padding:10px 0;border-bottom:1px solid #E8CFAF}
+.older time{font-weight:700;color:var(--rust)}
+.rail{position:sticky;top:84px;display:grid;gap:14px}
+.fact{padding:18px 20px;border-top:4px solid var(--gold);box-shadow:0 10px 22px rgba(121,14,4,.18)}
+.fact b{display:block;font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:clamp(42px,5vw,60px);line-height:1;color:var(--gold)}
+.fact p{margin:6px 0 4px}
+.share{background:var(--card);padding:18px 20px;display:grid;gap:10px;border-top:4px solid var(--rust)}
+.share .it{font-size:22px;color:var(--rust);margin:0}
+.share .btn{color:var(--rust)}.share .btn.solid{color:var(--ink)}
+@media(max-width:900px){.board .wrap{grid-template-columns:minmax(0,1fr)}.rail{position:static}}
+@media(max-width:600px){.pins{grid-template-columns:minmax(0,1fr)}.older li{grid-template-columns:minmax(0,1fr)}}
+
+.who .lead{color:var(--soft)}
+.types{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px}
+.types li{background:rgba(43,7,3,.4);border-left:4px solid var(--gold);padding:14px 16px;font-weight:700;box-shadow:0 6px 14px rgba(43,7,3,.2)}
+.types li small{display:block;font-weight:400;color:var(--soft);font-size:13px}
+
+.record h2 em{font-style:normal;color:var(--gold)}
+.record .intro{color:var(--soft);margin-top:14px}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+blockquote{margin:0;background:var(--rust) url(img/rust.svg) center/cover;border-left:6px solid var(--gold);padding:22px 24px}
+blockquote p{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(24px,2.8vw,32px);line-height:1.2;color:var(--gold)}
+blockquote footer{font-size:15px;color:var(--soft)}
+@media(max-width:760px){.quotes{grid-template-columns:minmax(0,1fr)}}
+
+.plist{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.plist li{background:rgba(43,7,3,.4);border-top:4px solid var(--gold);padding:16px 18px;box-shadow:0 6px 14px rgba(43,7,3,.2)}
+.plist a{font-weight:700;text-decoration:none}
+.plist a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+.plist small{display:block;color:var(--soft);font-size:14px;margin-top:6px}
+
+.foot{font-size:15px}
+.foot .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px}
+.foot h3{font-size:18px;margin-bottom:6px}
+.foot p{margin:0 0 6px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="draft">Preview · not live yet · public sources only</div>
+
+<header class="top red"><div class="wrap">
+<a class="brand" href="#start"><img src="img/mark-t.png" alt="">mindus.now</a>
+<nav aria-label="Sections"><a href="#board">Latest</a><a href="#who">Who we are</a><a href="#record">On the record</a><a href="#press">Press</a></nav>
+</div></header>
+
+<section class="hero band red" id="start">
+<div class="wrap">
+<img src="img/logo-square-t.png" alt="Don't mind us: the word DON'T crossed out in gold above MIND US, its letters filled with pictures of the businesses at Caxton Works">
+<div>
+<p class="it say">Ever so sorry to interrupt.</p>
+<h1>13 businesses at Caxton Works. Shut out overnight. Still waiting.</h1>
+<div class="clocks" id="clocks"></div>
+<div class="cta"><a class="btn solid" href="#board">What's new</a><a class="btn" href="#who">Who we are</a></div>
+</div>
+</div>
+</section>
+
+<div class="strap"><p>Answers in arrears. Not in our ears.</p></div>
+
+<section class="board band" id="board">
+<div class="wrap">
+<div>
+<p class="it say">Pardon the updates. There will be more.</p>
+<h2>Latest from the ground</h2>
+<div class="pins" id="pins"></div>
+<ul class="older" id="older"></ul>
+</div>
+<aside class="rail" aria-label="Key facts">
+<div id="facts" style="display:grid;gap:14px"></div>
+<div class="share">
+<p class="it">If you have a moment,</p>
+<button class="btn solid" id="copyLink" type="button">Copy the link to share</button>
+<a class="btn" href="https://www.writetothem.com">Write to your councillor or MP</a>
+</div>
+</aside>
+</div>
+</section>
+
+<section class="who band red" id="who">
+<div class="wrap">
+<p class="it say" style="color:var(--gold)">Don't mind us. We're only&hellip;</p>
+<h2>The <span class="k">business</span> people at Caxton</h2>
+<p class="lead" style="margin-top:14px">On 22 and 23 October the north blocks of Royal Gateway, Hoy Street, were evacuated on structural advice, and the south blocks followed on 30 October. Our 13 businesses sit on the ground floor. We closed the same night, and none of us has been back. The residents came first, and rightly so. We'd just quite like not to be forgotten.</p>
+<p class="lead">A climb with a mate, a coffee after, a takeaway on a Friday, a nursery pick-up, a session in the studio. You probably know one of us.</p>
+<ul class="types" id="types"></ul>
+</div>
+</section>
+
+<section class="record band ink" id="record">
+<div class="wrap">
+<p class="it say" style="color:var(--gold)">Terribly sorry to quote you back to yourselves.</p>
+<h2>Said in <em>Parliament</em>, 8 December</h2>
+<p class="intro">The developer, Galliard, gave evidence to the Housing, Communities and Local Government Committee. Parliament published the official transcript on 11 December.</p>
+<div class="quotes" id="quotes"></div>
+</div>
+</section>
+
+<section class="press band red" id="press">
+<div class="wrap">
+<p class="it say" style="color:var(--gold)">We hate to make a fuss, but others have.</p>
+<h2>In the press</h2>
+<ul class="plist" id="plist"></ul>
+</div>
+</section>
+
+<footer class="foot band ink">
+<div class="wrap">
+<div><h3>Corrections</h3><p>Everything here comes from public sources, linked beside it. If we've got something wrong, we'll put it right in public.</p></div>
+<div><h3>Who we are</h3><p>The business people of Caxton Works, Hoy Street, London E16.</p><p id="upd"></p></div>
+</div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const T="https://committees.parliament.uk/oralevidence/18472/html/";
+const IH="https://www.insidehousing.co.uk/insight/royal-gateway-transfer-slab-emergency-evacuation-the-full-story-99674";
+const fmt=(d,o)=>{const [y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString("en-GB",o||{weekday:"short",day:"numeric",month:"long",year:"numeric"});};
+
+// Two clocks. North: from 22 Oct 2026 (BST, UTC+1). South: from 30 Oct 2026 (GMT).
+const clocks=[["North block","n",Date.UTC(2026,9,21,23,0,0),"evacuated 22–23 October 2026"],["South block","s",Date.UTC(2026,9,30,0,0,0),"evacuated 30 October 2026"]];
+document.getElementById("clocks").innerHTML=clocks.map(c=>`<div class="clk" aria-label="Time since the ${esc(c[0])} was evacuated"><h3>${esc(c[0])}</h3><div class="n"><div><b id="${c[1]}d">0</b><span>days</span></div><div><b id="${c[1]}h">00</b><span>hrs</span></div><div><b id="${c[1]}m">00</b><span>mins</span></div><div><b id="${c[1]}s">00</b><span>secs</span></div></div><p>${esc(c[3])}</p></div>`).join("");
+const pad=n=>String(n).padStart(2,"0");
+const tick=()=>{for(const c of clocks){let s=Math.max(0,Math.floor((Date.now()-c[2])/1000));const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);s%=60;
+document.getElementById(c[1]+"d").textContent=d;document.getElementById(c[1]+"h").textContent=pad(h);document.getElementById(c[1]+"m").textContent=pad(m);document.getElementById(c[1]+"s").textContent=pad(s);}};
+tick();setInterval(tick,1000);
+
+// Updates: newest first. The first three are pinned; the rest go in the list. Add new ones at the top.
+const ups=[
+["2026-12-11","Parliament","Parliament publishes the official transcript of Galliard's evidence to the Housing Committee.",T],
+["2026-12-08","Parliament","Galliard appears before the Housing, Communities and Local Government Committee. Our MP, James Asser, raises the 13 businesses and their staff.","https://committees.parliament.uk/work/10178/"],
+["2026-11-24","Government","The Housing Secretary says Galliard is not doing enough, and that evacuated residents should be compensated.","https://www.yahoo.com/news/us/articles/tower-developer-not-doing-enough-195100693.html"],
+["2026-11-13","Press","Inside Housing reports on the evacuations, including the businesses at Caxton Works.","https://www.insidehousing.co.uk/news/residents-still-living-in-blocks-with-imminent-risk-to-life-amid-delay-in-providing-temporary-accommodation-99642"],
+["2026-10-30","On the ground","The south blocks are evacuated. Every business at Caxton Works is now closed.",IH],
+["2026-10-22","On the ground","The north blocks of Royal Gateway are evacuated on structural advice.",IH]];
+document.getElementById("pins").innerHTML=ups.slice(0,3).map((u,i)=>`<article class="pin${i?"":" lead"}"><span class="tag">${esc(u[1])}</span><time datetime="${esc(u[0])}">${esc(fmt(u[0]))}</time><p class="t">${esc(u[2])}</p><a class="src" href="${esc(u[3])}">Source</a></article>`).join("");
+document.getElementById("older").innerHTML=ups.slice(3).map(u=>`<li><time datetime="${esc(u[0])}">${esc(fmt(u[0],{day:"numeric",month:"short",year:"numeric"}))}</time><span>${esc(u[2])} <a class="src" href="${esc(u[3])}">Source</a></span></li>`).join("");
+document.getElementById("upd").textContent="Last updated "+fmt(ups[0][0])+".";
+
+const facts=[
+["13","independent businesses closed","James Asser MP, Housing Committee",T],
+["80–100","people employed by them, by our MP's estimate","James Asser MP, Housing Committee",T],
+["336","flats evacuated across Royal Gateway","BBC News","https://www.bbc.co.uk/news/articles/cj4gne6eezrwo"]];
+document.getElementById("facts").innerHTML=facts.map(f=>`<div class="fact red"><b>${esc(f[0])}</b><p>${esc(f[1])}</p><a class="src" href="${esc(f[3])}">${esc(f[2])}</a></div>`).join("");
+
+// Kinds of business, unnamed until each one agrees to be listed.
+const types=[["Climbing centre","bouldering, gym and café"],["Children's nursery","childcare for local families"],["Indian kitchen","takeaway"],["Ice cream makers",""],["Baklava bakery",""],["Bakery for dogs","and grooming"],["Hospitality",""],["Pilates studio",""],["Wellness and yoga studio",""],["Recording studio",""],["Mental health charity",""],["And more",""]];
+document.getElementById("types").innerHTML=types.map(t=>`<li>${esc(t[0])}${t[1]?`<small>${esc(t[1])}</small>`:""}</li>`).join("");
+
+const quotes=[
+["…are not forgotten","James Asser MP, on the 13 businesses (Q113)"],
+["…stand behind residents, landlords, and businesses","Galliard, on what it had committed to (Q93)"]];
+document.getElementById("quotes").innerHTML=quotes.map(q=>`<blockquote><p>“${esc(q[0])}”</p><footer>${esc(q[1])} · <a href="${T}">official transcript</a></footer></blockquote>`).join("");
+
+const press=[
+["2026-12-09","Inside Housing","Galliard boss refuses to apologise to residents of evacuated blocks as MPs press for clear verdict on safety","https://www.insidehousing.co.uk/home/galliard-boss-refuses-to-apologise-to-residents-of-evacuated-blocks-as-mps-press-for-clear-verdict-on-safety-100048"],
+["2026-12-09","Construction Magazine","Canning Town Caxton Works: Arup and Buro Happold investigate structural safety","https://www.constructionmagazine.uk/2026/12/canning-town-caxton-works-structural-investigations.html"],
+["2026-11-26","Inside Housing","Royal Gateway transfer slab emergency evacuation: the full story",IH],
+["2026-11-24","BBC London","Tower developer ‘not doing enough’, says Rayner","https://www.yahoo.com/news/us/articles/tower-developer-not-doing-enough-195100693.html"],
+["2026-11-24","Evening Standard","Residents evacuated from unsafe London towers should be compensated","https://www.aol.co.uk/articles/angela-rayner-residents-evacuated-unsafe-160847000.html"],
+["2026-11-19","BBC News","Hundreds still homeless after being evacuated from ‘unsafe’ flats","https://www.yahoo.com/news/world/articles/hundreds-still-homeless-being-evacuated-134635783.html"],
+["2026-11-13","Inside Housing","Residents still living in blocks with ‘imminent risk to life’ amid delay in providing temporary accommodation","https://www.insidehousing.co.uk/news/residents-still-living-in-blocks-with-imminent-risk-to-life-amid-delay-in-providing-temporary-accommodation-99642"],
+["2026-11-03","BBC News","Evacuees’ fear as no return date is set for flats","https://www.yahoo.com/news/us/articles/evacuees-fear-no-return-date-160046730.html"],
+["2026-11-03","Construction Enquirer","Emergency works ordered as Galliard tower crisis widens","https://www.constructionenquirer.com/?p=512779"]];
+document.getElementById("plist").innerHTML=press.map(p=>`<li><a href="${esc(p[3])}">${esc(p[2])}</a><small>${esc(p[1])} · ${esc(fmt(p[0]))}</small></li>`).join("");
+
+const b=document.getElementById("copyLink");
+b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("https://mindus.now");b.textContent="Link copied";}catch(e){b.textContent="mindus.now";}});
+}
+</script>
+</body>
+</html>

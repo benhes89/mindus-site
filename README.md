@@ -8,3 +8,5 @@ Updates live in the `ups` array near the end of index.html (newest first). Publi
 2. Find `const ups=[` and add a new line at the top of the list, in this shape:
    `["2026-12-14","On the ground","What happened, in one or two sentences.","https://link-to-the-public-source"],`
 3. Click "Commit changes". The site updates within a couple of minutes.
+
+Rust texture: "Rust Coarse 01" from Poly Haven (CC0), https://polyhaven.com/a/rust_coarse_01, resized and tinted.

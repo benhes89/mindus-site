@@ -110,6 +110,23 @@ blockquote footer{font-size:15px;color:var(--soft)}
 .plist a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
 .plist small{display:block;color:var(--soft);font-size:14px;margin-top:6px}
 
+.stakes h2,.stakes .it{color:var(--rust)}
+.stakes .intro{color:var(--mute);margin-top:14px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+.card{background:var(--card);padding:22px 24px 18px;border-top:6px solid var(--rust);box-shadow:0 2px 0 rgba(43,7,3,.08),0 12px 24px rgba(121,14,4,.14)}
+.card h3{font-size:22px;color:var(--rust);margin-bottom:12px;text-transform:uppercase}
+.card ul{margin:0 0 12px;padding-left:1.1em}.card li{margin-bottom:8px}
+.card .big{font-family:"Archivo Black",Impact,sans-serif;font-size:clamp(40px,4.4vw,56px);line-height:1;color:var(--rust);display:block}
+.card .vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 14px}
+.card .vs div{border-left:4px solid var(--gold);padding-left:12px}
+.card .vs small{display:block;font-size:14px;color:var(--mute)}
+.card .src{display:block;margin-top:4px}
+@media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
+.future .lead{color:var(--soft)}
+.future .hold{margin-top:26px;border:2px dashed var(--gold);padding:22px 24px;max-width:820px}
+.future .hold h3{color:var(--gold);font-size:20px;text-transform:uppercase;margin-bottom:10px}
+.future ul{margin:0;padding-left:1.1em}.future li{margin-bottom:8px}
+
 .foot{font-size:15px}
 .foot .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px}
 .foot h3{font-size:18px;margin-bottom:6px}
@@ -120,7 +137,7 @@ blockquote footer{font-size:15px;color:var(--soft)}
 
 <header class="top red"><div class="wrap">
 <a class="brand" href="#start"><img src="img/mark-t.png" alt="">mindus.now</a>
-<nav aria-label="Sections"><a href="#board">Latest</a><a href="#who">Who we are</a><a href="#record">On the record</a><a href="#press">Press</a></nav>
+<nav aria-label="Sections"><a href="#board">Latest</a><a href="#who">Who we are</a><a href="#stakes">What's at stake</a><a href="#record">On the record</a><a href="#press">Press</a></nav>
 </div></header>
 
 <section class="hero band red" id="start">
@@ -142,11 +159,11 @@ blockquote footer{font-size:15px;color:var(--soft)}
 <div>
 <p class="it say">Pardon the updates. There will be more.</p>
 <h2>Latest from the ground</h2>
-<div class="pins" id="pins"><!--s:pins--><article class="pin lead"><span class="tag">Parliament</span><time datetime="2026-12-11">Fri, 11 December 2026</time><p class="t">Parliament publishes the official transcript of Galliard's evidence to the Housing Committee.</p><a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">Source</a></article><article class="pin"><span class="tag">Parliament</span><time datetime="2026-12-08">Tue, 8 December 2026</time><p class="t">Galliard appears before the Housing, Communities and Local Government Committee. Our MP, James Asser, raises the 13 businesses and their staff.</p><a class="src" href="https://committees.parliament.uk/work/10178/">Source</a></article><article class="pin"><span class="tag">Government</span><time datetime="2026-11-24">Tue, 24 November 2026</time><p class="t">The Housing Secretary says Galliard is not doing enough, and that evacuated residents should be compensated.</p><a class="src" href="https://www.yahoo.com/news/us/articles/tower-developer-not-doing-enough-195100693.html">Source</a></article><!--e:pins--></div>
-<ul class="older" id="older"><!--s:older--><li><time datetime="2026-11-13">13 Nov 2026</time><span>Inside Housing reports on the evacuations, including the businesses at Caxton Works. <a class="src" href="https://www.insidehousing.co.uk/news/residents-still-living-in-blocks-with-imminent-risk-to-life-amid-delay-in-providing-temporary-accommodation-99642">Source</a></span></li><li><time datetime="2026-10-30">30 Oct 2026</time><span>The south blocks are evacuated. Every business at Caxton Works is now closed. <a class="src" href="https://www.insidehousing.co.uk/insight/royal-gateway-transfer-slab-emergency-evacuation-the-full-story-99674">Source</a></span></li><li><time datetime="2026-10-22">22 Oct 2026</time><span>The north blocks of Royal Gateway are evacuated on structural advice. <a class="src" href="https://www.insidehousing.co.uk/insight/royal-gateway-transfer-slab-emergency-evacuation-the-full-story-99674">Source</a></span></li><!--e:older--></ul>
+<div class="pins" id="pins"><!--s:pins--><article class="pin lead"><span class="tag">From us</span><time datetime="2026-12-11">Fri, 11 December 2026</time><p class="t">Friday was a big step. For the first time, everyone involved met round one table. Seven weeks is better than never, but it's still not good enough. Nothing is settled yet. This week has been pivotal.</p></article><article class="pin"><span class="tag">Parliament</span><time datetime="2026-12-11">Fri, 11 December 2026</time><p class="t">Parliament publishes the official transcript of Galliard's evidence to the Housing Committee.</p><a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">Source</a></article><article class="pin"><span class="tag">Parliament</span><time datetime="2026-12-08">Tue, 8 December 2026</time><p class="t">Galliard appears before the Housing, Communities and Local Government Committee. Our MP, James Asser, raises the 13 businesses and their staff.</p><a class="src" href="https://committees.parliament.uk/work/10178/">Source</a></article><!--e:pins--></div>
+<ul class="older" id="older"><!--s:older--><li><time datetime="2026-11-24">24 Nov 2026</time><span>The Housing Secretary says Galliard is not doing enough, and that evacuated residents should be compensated. <a class="src" href="https://www.yahoo.com/news/us/articles/tower-developer-not-doing-enough-195100693.html">Source</a></span></li><li><time datetime="2026-11-13">13 Nov 2026</time><span>Inside Housing reports on the evacuations, including the businesses at Caxton Works. <a class="src" href="https://www.insidehousing.co.uk/news/residents-still-living-in-blocks-with-imminent-risk-to-life-amid-delay-in-providing-temporary-accommodation-99642">Source</a></span></li><li><time datetime="2026-10-30">30 Oct 2026</time><span>The south blocks are evacuated. Every business at Caxton Works is now closed. <a class="src" href="https://www.insidehousing.co.uk/insight/royal-gateway-transfer-slab-emergency-evacuation-the-full-story-99674">Source</a></span></li><li><time datetime="2026-10-22">22 Oct 2026</time><span>The north blocks of Royal Gateway are evacuated on structural advice. <a class="src" href="https://www.insidehousing.co.uk/insight/royal-gateway-transfer-slab-emergency-evacuation-the-full-story-99674">Source</a></span></li><!--e:older--></ul>
 </div>
 <aside class="rail" aria-label="Key facts">
-<div id="facts" style="display:grid;gap:14px"><!--s:facts--><div class="fact red"><b>13</b><p>independent businesses closed</p><a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">James Asser MP, Housing Committee</a></div><div class="fact red"><b>80–100</b><p>people employed by them, by our MP's estimate</p><a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">James Asser MP, Housing Committee</a></div><div class="fact red"><b>336</b><p>flats evacuated across Royal Gateway</p><a class="src" href="https://www.bbc.co.uk/news/articles/cj4gne6eezrwo">BBC News</a></div><!--e:facts--></div>
+<div id="facts" style="display:grid;gap:14px"><!--s:facts--><div class="fact red"><b>13</b><p>independent businesses closed</p><a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">James Asser MP, Housing Committee</a></div><div class="fact red"><b>~100</b><p>people who work here, counting our 17 founders and directors</p><a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">Our MP estimates 80–100 staff (Housing Committee)</a></div><div class="fact red"><b>336</b><p>flats evacuated across Royal Gateway</p><a class="src" href="https://www.bbc.co.uk/news/articles/cj4gne6eezrwo">BBC News</a></div><!--e:facts--></div>
 <div class="share">
 <p class="it">If you have a moment,</p>
 <button class="btn solid" id="copyLink" type="button">Copy the link to share</button>
@@ -163,6 +180,73 @@ blockquote footer{font-size:15px;color:var(--soft)}
 <p class="lead" style="margin-top:14px">On 22 and 23 October the north blocks of Royal Gateway, Hoy Street, were evacuated on structural advice, and the south blocks followed on 30 October. Our 13 businesses sit on the ground floor. We closed the same night, and none of us has been back. The residents came first, and rightly so. We'd just quite like not to be forgotten.</p>
 <p class="lead">A climb with a mate, a coffee after, a takeaway on a Friday, a nursery pick-up, a session in the studio. You probably know one of us.</p>
 <ul class="types" id="types"><!--s:types--><li>Climbing centre<small>bouldering, gym and café</small></li><li>Children's nursery<small>childcare for local families</small></li><li>Indian kitchen<small>takeaway</small></li><li>Ice cream makers</li><li>Baklava bakery</li><li>Bakery for dogs<small>and grooming</small></li><li>Hospitality</li><li>Pilates studio</li><li>Wellness and yoga studio</li><li>Recording studio</li><li>Mental health charity</li><li>And more</li><!--e:types--></ul>
+</div>
+</section>
+
+<section class="stakes band" id="stakes">
+<div class="wrap">
+<p class="it say">Forgive us for taking it personally.</p>
+<h2>What's at stake</h2>
+<p class="intro">Every business here started as somebody's dream, saved for and sacrificed for. Here is why seven weeks shut is not something we can simply wait out.</p>
+<div class="cards">
+
+<article class="card">
+<h3>Sorry, it isn't insured</h3>
+<ul>
+<li>A defect in the structure of someone else's building isn't a risk a tenant can insure against. That leaves us carrying the cost.</li>
+<li>Most business policies cut cover back once a premises has been empty for 30 days, often to fire and a few other named events. Theft and damage drop out. We passed 30 days in November.</li>
+<li>No income. We can't get to our stock or equipment. The bills keep coming.</li>
+<li>The site was only made secure after a weekend of attempted break-ins. The next weekend, one of our units was broken into. That has to stop.</li>
+</ul>
+<a class="src" href="https://bionic.co.uk/business-insurance/guides/unoccupancy/">How unoccupancy clauses work (Bionic guide)</a>
+</article>
+
+<article class="card">
+<h3>How long can a business hold its breath?</h3>
+<div class="vs"><div><span class="big">27</span><small>days of cash the typical small business holds in reserve</small></div><div><span class="big" id="dayN">53</span><small>days our first businesses have been shut</small></div></div>
+<p>A small business keeps a few weeks of cash, not a few months. After that, rent, wages and loan repayments come out of savings, or don't get paid.</p>
+<a class="src" href="https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/report-cash-flows-balances-and-buffer-days">JPMorgan Chase Institute, 2016 (US study of 597,000 small businesses)</a>
+<a class="src" href="https://ca.news.yahoo.com/six-10-uk-firms-no-230134494.html">In the UK, 6 in 10 firms had three months' cash or less (British Chambers of Commerce, 2020)</a>
+</article>
+
+<article class="card">
+<h3>What "going bust" really means</h3>
+<p>When a limited company fails, the company's debts die with it. The people behind it get no payout and have no one to claim against.</p>
+<p>But small business owners are usually asked to personally guarantee the loans and the lease. When the company can't pay, the owner must. Their home, car and savings can be taken, and if that isn't enough, they can be made bankrupt.</p>
+<p>Life savings, gone. That is what is on the line here.</p>
+<a class="src" href="https://www.gov.uk/guidance/personal-guarantees">GOV.UK: personal guarantees</a>
+</article>
+
+<article class="card">
+<h3>Your local business, brought to you by someone's savings</h3>
+<ul>
+<li>Opening an independent restaurant in a good London spot can cost £200,000 to £1 million.</li>
+<li>55% of small business owners say they couldn't have started without financial help from others.</li>
+<li>The average owner works more than ten hours a day, and 17% took not one full day off last year.</li>
+</ul>
+<p>That's what was shut out overnight. Around 100 people, founders included, and the money and years they put in.</p>
+<a class="src" href="https://pos.toasttab.com/uk/blog/on-the-line/how-much-does-it-cost-to-open-a-small-restaurant-london">Toast, June 2026</a>
+<a class="src" href="https://www.yorkshirepost.co.uk/read-this/the-average-sme-started-with-less-than-ps6000-to-get-their-business-off-the-ground-5404456">Santander and OnePoll, November 2025</a>
+<a class="src" href="https://workplacejournal.co.uk/2026/06/nearly-one-million-small-business-owners-take-no-days-off-each-year-tide-finds/">Tide Business Benchmark Index, June 2026</a>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="future band red" id="future">
+<div class="wrap">
+<p class="it say" style="color:var(--gold)">Pardon us for planning ahead.</p>
+<h2>What happens next</h2>
+<p class="lead" style="margin-top:14px">Nothing about the future of Royal Gateway and Caxton Works is settled yet. When it is, you'll read it here first.</p>
+<div class="hold">
+<h3>What we're asking for</h3>
+<ul>
+<li>A seat at the table alongside the residents, not above them, as decisions are made.</li>
+<li>Clear dates: when we can get our things out, and when, or whether, we can reopen.</li>
+<li>Support to keep our businesses alive until then.</li>
+</ul>
+</div>
 </div>
 </section>
 
@@ -204,22 +288,24 @@ const pad=n=>String(n).padStart(2,"0");
 const tick=()=>{for(const c of clocks){let s=Math.max(0,Math.floor((Date.now()-c[2])/1000));const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);s%=60;
 document.getElementById(c[1]+"d").textContent=d;document.getElementById(c[1]+"h").textContent=pad(h);document.getElementById(c[1]+"m").textContent=pad(m);document.getElementById(c[1]+"s").textContent=pad(s);}};
 tick();setInterval(tick,1000);
+const dn=document.getElementById("dayN");if(dn)dn.textContent=Math.floor((Date.now()-clocks[0][2])/86400000);
 
 // Updates: newest first. The first three are pinned; the rest go in the list. Add new ones at the top.
 const ups=[
+["2026-12-11","From us","Friday was a big step. For the first time, everyone involved met round one table. Seven weeks is better than never, but it's still not good enough. Nothing is settled yet. This week has been pivotal.",""],
 ["2026-12-11","Parliament","Parliament publishes the official transcript of Galliard's evidence to the Housing Committee.",T],
 ["2026-12-08","Parliament","Galliard appears before the Housing, Communities and Local Government Committee. Our MP, James Asser, raises the 13 businesses and their staff.","https://committees.parliament.uk/work/10178/"],
 ["2026-11-24","Government","The Housing Secretary says Galliard is not doing enough, and that evacuated residents should be compensated.","https://www.yahoo.com/news/us/articles/tower-developer-not-doing-enough-195100693.html"],
 ["2026-11-13","Press","Inside Housing reports on the evacuations, including the businesses at Caxton Works.","https://www.insidehousing.co.uk/news/residents-still-living-in-blocks-with-imminent-risk-to-life-amid-delay-in-providing-temporary-accommodation-99642"],
 ["2026-10-30","On the ground","The south blocks are evacuated. Every business at Caxton Works is now closed.",IH],
 ["2026-10-22","On the ground","The north blocks of Royal Gateway are evacuated on structural advice.",IH]];
-document.getElementById("pins").innerHTML=ups.slice(0,3).map((u,i)=>`<article class="pin${i?"":" lead"}"><span class="tag">${esc(u[1])}</span><time datetime="${esc(u[0])}">${esc(fmt(u[0]))}</time><p class="t">${esc(u[2])}</p><a class="src" href="${esc(u[3])}">Source</a></article>`).join("");
-document.getElementById("older").innerHTML=ups.slice(3).map(u=>`<li><time datetime="${esc(u[0])}">${esc(fmt(u[0],{day:"numeric",month:"short",year:"numeric"}))}</time><span>${esc(u[2])} <a class="src" href="${esc(u[3])}">Source</a></span></li>`).join("");
+document.getElementById("pins").innerHTML=ups.slice(0,3).map((u,i)=>`<article class="pin${i?"":" lead"}"><span class="tag">${esc(u[1])}</span><time datetime="${esc(u[0])}">${esc(fmt(u[0]))}</time><p class="t">${esc(u[2])}</p>${u[3]?`<a class="src" href="${esc(u[3])}">Source</a>`:""}</article>`).join("");
+document.getElementById("older").innerHTML=ups.slice(3).map(u=>`<li><time datetime="${esc(u[0])}">${esc(fmt(u[0],{day:"numeric",month:"short",year:"numeric"}))}</time><span>${esc(u[2])}${u[3]?` <a class="src" href="${esc(u[3])}">Source</a>`:""}</span></li>`).join("");
 document.getElementById("upd").textContent="Last updated "+fmt(ups[0][0])+".";
 
 const facts=[
 ["13","independent businesses closed","James Asser MP, Housing Committee",T],
-["80–100","people employed by them, by our MP's estimate","James Asser MP, Housing Committee",T],
+["~100","people who work here, counting our 17 founders and directors","Our MP estimates 80–100 staff (Housing Committee)",T],
 ["336","flats evacuated across Royal Gateway","BBC News","https://www.bbc.co.uk/news/articles/cj4gne6eezrwo"]];
 document.getElementById("facts").innerHTML=facts.map(f=>`<div class="fact red"><b>${esc(f[0])}</b><p>${esc(f[1])}</p><a class="src" href="${esc(f[3])}">${esc(f[2])}</a></div>`).join("");
 

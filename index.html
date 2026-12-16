@@ -129,9 +129,10 @@ blockquote footer{font-size:15px;color:var(--soft)}
 .future .hold h3{color:var(--gold);font-size:20px;text-transform:uppercase;margin-bottom:10px}
 .future ul{margin:0;padding-left:1.1em}.future li{margin-bottom:8px}
 
-.posts .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);align-items:center}
+.posts .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:clamp(24px,4vw,56px);align-items:center}
 .posts h2,.posts .it{color:var(--rust)}
-.posts .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.posts .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:600px){.posts .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .posts figure{margin:0}
 .posts img{width:100%;height:auto;display:block;box-shadow:0 12px 24px rgba(121,14,4,.2)}
 .posts figcaption{font-size:14px;color:var(--mute);margin-top:8px}
@@ -265,11 +266,12 @@ blockquote footer{font-size:15px;color:var(--soft)}
 <div>
 <p class="it say">If it's not too much bother&hellip;</p>
 <h2>Share a post</h2>
-<p style="margin-top:14px">Save either image and post it, or send it to someone who should see it. Tag it with mindus.now.</p>
+<p style="margin-top:14px">Save any image and post it, or send it to someone who should see it. Tag it with mindus.now.</p>
 </div>
 <div class="grid">
 <figure><a href="img/posts/not-yet.jpg" download><img src="img/posts/not-yet.jpg" width="1080" height="1350" loading="lazy" alt="Post reading: You'd think we're being supported. Not yet. Seven weeks before everyone involved sat round one table. That was a big step, and we're grateful for it. Nothing is settled yet."></a><figcaption>"Not yet." Tap to download.</figcaption></figure>
 <figure><a href="img/posts/all-we-want.jpg" download><img src="img/posts/all-we-want.jpg" width="1080" height="1350" loading="lazy" alt="Post reading: All we want for Christmas, if it's no trouble: 1, a date. 2, a plan. 3, support on a par with residents. 4, one table, every week."></a><figcaption>"All we want for Christmas." Tap to download.</figcaption></figure>
+<figure><a href="img/posts/advent.jpg" download><img src="img/posts/advent.jpg" width="1080" height="1350" loading="lazy" alt="Advent calendar post: behind every door, a business that can't open. Thirteen doors, ten labelled with a kind of business: ice cream, hospitality, dog bakery, climbing, baklava, Indian kitchen, nursery, Pilates, wellness and yoga, recording studio. A gold panel reads: none of them opening."></a><figcaption>"Behind every door." Tap to download.</figcaption></figure>
 </div>
 </div>
 </section>

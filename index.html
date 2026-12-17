@@ -65,6 +65,14 @@ a{color:inherit;text-decoration-color:var(--gold);text-decoration-thickness:2px;
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero img{max-width:300px;margin:0 auto}}
 @media(max-width:560px){.clocks{grid-template-columns:minmax(0,1fr)}}
 
+.ask{background:var(--paper);border-bottom:6px solid var(--rust);padding:clamp(28px,4vw,48px) max(5vw,16px)}
+.ask .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.ask .it{color:var(--rust);margin:0 0 6px}
+.ask h2{color:var(--rust);font-size:clamp(30px,4.4vw,54px)}
+.ask p.b{margin:14px 0 0;font-size:18px}
+.ask .cd{background:var(--rust);color:var(--paper);text-align:center;padding:20px;border-top:6px solid var(--gold);box-shadow:0 12px 24px rgba(121,14,4,.2)}
+.ask .cd b{display:block;font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:clamp(56px,7vw,88px);line-height:1;color:var(--gold)}
+@media(max-width:760px){.ask .wrap{grid-template-columns:minmax(0,1fr)}}
 .strap{background:var(--gold);color:var(--ink);text-align:center;padding:18px 16px;box-shadow:inset 0 -6px 0 rgba(43,7,3,.12)}
 .strap .k::after{background:var(--rust)}
 .strap p{margin:0 auto;max-width:none;font-family:"Archivo Black",Impact,sans-serif;font-size:clamp(22px,3.4vw,40px);text-transform:uppercase;line-height:1.05}
@@ -148,7 +156,7 @@ blockquote footer{font-size:15px;color:var(--soft)}
 
 <header class="top red"><div class="wrap">
 <a class="brand" href="#start"><img src="img/mark-t.png" alt="">mindus.now</a>
-<nav aria-label="Sections"><a href="#board">Latest</a><a href="#who">Who we are</a><a href="#stakes">What's at stake</a><a href="#record">On the record</a><a href="#press">Press</a></nav>
+<nav aria-label="Sections"><a href="#ask">Our ask</a><a href="#board">Latest</a><a href="#who">Who we are</a><a href="#stakes">What's at stake</a><a href="#record">On the record</a><a href="#press">Press</a></nav>
 </div></header>
 
 <section class="hero band red" id="start">
@@ -163,6 +171,16 @@ blockquote footer{font-size:15px;color:var(--soft)}
 </div>
 </section>
 
+<section class="ask" id="ask" aria-labelledby="askh">
+<div class="wrap">
+<div>
+<p class="it say">Ever so sorry to ask, but we must.</p>
+<h2 id="askh">Our ask: pay the businesses by Christmas Eve.</h2>
+<p class="b">On 16 December the businesses at Caxton Works wrote to Galliard asking for a payment by 24 December. We've been shut since October, with no income and the bills still coming. A payment before Christmas would help keep these businesses alive into the new year.</p>
+</div>
+<div class="cd"><b id="xmas">7</b><span>days to Christmas Eve</span></div>
+</div>
+</section>
 <div class="strap"><p>Answers in <span class="k">arrears</span> our ears.</p></div>
 
 <section class="board band" id="board">
@@ -170,8 +188,8 @@ blockquote footer{font-size:15px;color:var(--soft)}
 <div>
 <p class="it say">Pardon the updates. There will be more.</p>
 <h2>Latest from the ground</h2>
-<div class="pins" id="pins"><!--s:pins--><article class="pin lead"><span class="tag">From us</span><time datetime="2026-12-16">Wed, 16 December 2026</time><p class="t">Day 55. The run-up to Christmas is when many small businesses earn the most. Ours are still shut, and nothing is settled yet.</p></article><article class="pin"><span class="tag">From us</span><time datetime="2026-12-12">Sat, 12 December 2026</time><p class="t">Thank you to Newham Council for bringing everyone involved round one table. We'd like it to keep happening, every week, until this is sorted.</p></article><article class="pin"><span class="tag">From us</span><time datetime="2026-12-11">Fri, 11 December 2026</time><p class="t">Friday was a big step. For the first time, everyone involved met round one table. Seven weeks is better than never, but it's still not good enough. Nothing is settled yet. This week has been pivotal.</p></article><!--e:pins--></div>
-<ul class="older" id="older"><!--s:older--><li><time datetime="2026-12-11">11 Dec 2026</time><span>Parliament publishes the official transcript of Galliard's evidence to the Housing Committee. <a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">Source</a></span></li><li><time datetime="2026-12-08">8 Dec 2026</time><span>Galliard tells MPs it is "personally arranging to meet the commercial tenants", with Newham hosting. <a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">Source</a></span></li><li><time datetime="2026-12-08">8 Dec 2026</time><span>Galliard appears before the Housing, Communities and Local Government Committee. Our MP, James Asser, raises the 13 businesses and their staff. <a class="src" href="https://committees.parliament.uk/work/10178/">Source</a></span></li><li><time datetime="2026-11-24">24 Nov 2026</time><span>The Housing Secretary says Galliard is not doing enough, and that evacuated residents should be compensated. <a class="src" href="https://www.yahoo.com/news/us/articles/tower-developer-not-doing-enough-195100693.html">Source</a></span></li><li><time datetime="2026-11-13">13 Nov 2026</time><span>Inside Housing reports on the evacuations, including the businesses at Caxton Works. <a class="src" href="https://www.insidehousing.co.uk/news/residents-still-living-in-blocks-with-imminent-risk-to-life-amid-delay-in-providing-temporary-accommodation-99642">Source</a></span></li><li><time datetime="2026-10-30">30 Oct 2026</time><span>The south blocks are evacuated. Every business at Caxton Works is now closed. <a class="src" href="https://www.insidehousing.co.uk/insight/royal-gateway-transfer-slab-emergency-evacuation-the-full-story-99674">Source</a></span></li><li><time datetime="2026-10-22">22 Oct 2026</time><span>The north blocks of Royal Gateway are evacuated on structural advice. <a class="src" href="https://www.insidehousing.co.uk/insight/royal-gateway-transfer-slab-emergency-evacuation-the-full-story-99674">Source</a></span></li><!--e:older--></ul>
+<div class="pins" id="pins"><!--s:pins--><article class="pin lead"><span class="tag">Our ask</span><time datetime="2026-12-16">Wed, 16 December 2026</time><p class="t">The businesses write to Galliard asking for a payment by 24 December. It's our number one ask.</p></article><article class="pin"><span class="tag">From us</span><time datetime="2026-12-16">Wed, 16 December 2026</time><p class="t">Day 55. The run-up to Christmas is when many small businesses earn the most. Ours are still shut, and nothing is settled yet.</p></article><article class="pin"><span class="tag">From us</span><time datetime="2026-12-12">Sat, 12 December 2026</time><p class="t">Thank you to Newham Council for bringing everyone involved round one table. We'd like it to keep happening, every week, until this is sorted.</p></article><!--e:pins--></div>
+<ul class="older" id="older"><!--s:older--><li><time datetime="2026-12-11">11 Dec 2026</time><span>Friday was a big step. For the first time, everyone involved met round one table. Seven weeks is better than never, but it's still not good enough. Nothing is settled yet. This week has been pivotal.</span></li><li><time datetime="2026-12-11">11 Dec 2026</time><span>Parliament publishes the official transcript of Galliard's evidence to the Housing Committee. <a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">Source</a></span></li><li><time datetime="2026-12-08">8 Dec 2026</time><span>Galliard tells MPs it is "personally arranging to meet the commercial tenants", with Newham hosting. <a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">Source</a></span></li><li><time datetime="2026-12-08">8 Dec 2026</time><span>Galliard appears before the Housing, Communities and Local Government Committee. Our MP, James Asser, raises the 13 businesses and their staff. <a class="src" href="https://committees.parliament.uk/work/10178/">Source</a></span></li><li><time datetime="2026-11-24">24 Nov 2026</time><span>The Housing Secretary says Galliard is not doing enough, and that evacuated residents should be compensated. <a class="src" href="https://www.yahoo.com/news/us/articles/tower-developer-not-doing-enough-195100693.html">Source</a></span></li><li><time datetime="2026-11-13">13 Nov 2026</time><span>Inside Housing reports on the evacuations, including the businesses at Caxton Works. <a class="src" href="https://www.insidehousing.co.uk/news/residents-still-living-in-blocks-with-imminent-risk-to-life-amid-delay-in-providing-temporary-accommodation-99642">Source</a></span></li><li><time datetime="2026-10-30">30 Oct 2026</time><span>The south blocks are evacuated. Every business at Caxton Works is now closed. <a class="src" href="https://www.insidehousing.co.uk/insight/royal-gateway-transfer-slab-emergency-evacuation-the-full-story-99674">Source</a></span></li><li><time datetime="2026-10-22">22 Oct 2026</time><span>The north blocks of Royal Gateway are evacuated on structural advice. <a class="src" href="https://www.insidehousing.co.uk/insight/royal-gateway-transfer-slab-emergency-evacuation-the-full-story-99674">Source</a></span></li><!--e:older--></ul>
 </div>
 <aside class="rail" aria-label="Key facts">
 <div id="facts" style="display:grid;gap:14px"><!--s:facts--><div class="fact red"><b>13</b><p>independent businesses closed</p><a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">James Asser MP, Housing Committee</a></div><div class="fact red"><b>~100</b><p>people who worked here on 22 October, founders and directors included</p><a class="src" href="https://committees.parliament.uk/oralevidence/18472/html/">Our MP estimates 80–100 staff, plus our 17 founders (Housing Committee)</a></div><div class="fact red"><b>~25%</b><p>of those jobs already lost</p><span class="src">Our own count, December 2026</span></div><div class="fact red"><b>336</b><p>flats evacuated across Royal Gateway</p><a class="src" href="https://www.bbc.co.uk/news/articles/cj4gne6eezrwo">BBC News</a></div><!--e:facts--></div>
@@ -253,6 +271,7 @@ blockquote footer{font-size:15px;color:var(--soft)}
 <div class="hold">
 <h3>What we're asking for</h3>
 <ul>
+<li><strong>A payment to the businesses by 24 December.</strong></li>
 <li>A seat at the table alongside the residents, not above them, as decisions are made.</li>
 <li>Clear dates: when we can get our things out, and when, or whether, we can reopen.</li>
 <li>Support to keep our businesses alive until then.</li>
@@ -314,10 +333,12 @@ const pad=n=>String(n).padStart(2,"0");
 const tick=()=>{for(const c of clocks){let s=Math.max(0,Math.floor((Date.now()-c[2])/1000));const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);s%=60;
 document.getElementById(c[1]+"d").textContent=d;document.getElementById(c[1]+"h").textContent=pad(h);document.getElementById(c[1]+"m").textContent=pad(m);document.getElementById(c[1]+"s").textContent=pad(s);}};
 tick();setInterval(tick,1000);
+const xe=document.getElementById("xmas");if(xe){const t=new Date(),x=new Date(2026,11,24);xe.textContent=Math.max(0,Math.ceil((x-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/86400000));if(+xe.textContent===0)xe.nextElementSibling.textContent="It's Christmas Eve";}
 const dn=document.getElementById("dayN");if(dn)dn.textContent=Math.floor((Date.now()-clocks[0][2])/86400000);
 
 // Updates: newest first. The first three are pinned; the rest go in the list. Add new ones at the top.
 const ups=[
+["2026-12-16","Our ask","The businesses write to Galliard asking for a payment by 24 December. It's our number one ask.",""],
 ["2026-12-16","From us","Day 55. The run-up to Christmas is when many small businesses earn the most. Ours are still shut, and nothing is settled yet.",""],
 ["2026-12-12","From us","Thank you to Newham Council for bringing everyone involved round one table. We'd like it to keep happening, every week, until this is sorted.",""],
 ["2026-12-11","From us","Friday was a big step. For the first time, everyone involved met round one table. Seven weeks is better than never, but it's still not good enough. Nothing is settled yet. This week has been pivotal.",""],

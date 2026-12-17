@@ -190,7 +190,7 @@ blockquote footer{font-size:15px;color:var(--soft)}
 <h2>The <span class="k">business</span> people at Caxton</h2>
 <p class="lead" style="margin-top:14px">On 22 October the north blocks of Royal Gateway, Hoy Street, were evacuated on structural advice, and the south blocks followed on 30 October. Our 13 businesses sit on the ground floor. We closed the same night, and none of us has been back. The residents came first, and rightly so. We'd just quite like not to be forgotten.</p>
 <p class="lead">A climb with a mate, a coffee after, a takeaway on a Friday, a nursery pick-up, a session in the studio. You probably know one of us.</p>
-<ul class="types" id="types"><!--s:types--><li>Rise Climbing<small>climbing centre, gym and café</small></li><li>Golden Sparks Nursery<small>children's nursery</small></li><li>Urban Spicy<small>Indian kitchen</small></li><li>Brass Monkey<small>ice cream makers</small></li><li>The Baklava Company<small>baklava bakery</small></li><li>Tongues &amp; Tails<small>dog bakery and grooming</small></li><li>The Garnet Pilates<small>Pilates studio</small></li><li>The Record Label<small>recording studio</small></li><li>Loaf.ly</li><li>Mad About</li><li>Hospitality</li><li>Wellness and yoga studio</li><li>Mental health charity</li><!--e:types--></ul>
+<ul class="types" id="types"><!--s:types--><li>Rise Climbing<small>climbing centre, gym and café</small></li><li>Golden Sparks Nursery<small>children's nursery</small></li><li>Urban Spicy<small>Indian kitchen</small></li><li>Brass Monkey<small>ice cream makers</small></li><li>The Baklava Company<small>baklava bakery</small></li><li>Tongues &amp; Tails<small>dog bakery and grooming</small></li><li>The Garnet Pilates<small>Pilates studio</small></li><li>The Record Label<small>recording studio</small></li><li>Loaf.ly</li><li>Hospitality</li><li>Wellness and yoga studio</li><li>Mental health charity</li><!--e:types--></ul>
 </div>
 </section>
 
@@ -340,7 +340,7 @@ const facts=[
 document.getElementById("facts").innerHTML=facts.map(f=>`<div class="fact red"><b>${esc(f[0])}</b><p>${esc(f[1])}</p>${f[3]?`<a class="src" href="${esc(f[3])}">${esc(f[2])}</a>`:`<span class="src">${esc(f[2])}</span>`}</div>`).join("");
 
 // Business name (or type, where the display name isn't confirmed) and what it is. Names only; nothing is attributed to them.
-const types=[["Rise Climbing","climbing centre, gym and café"],["Golden Sparks Nursery","children's nursery"],["Urban Spicy","Indian kitchen"],["Brass Monkey","ice cream makers"],["The Baklava Company","baklava bakery"],["Tongues & Tails","dog bakery and grooming"],["The Garnet Pilates","Pilates studio"],["The Record Label","recording studio"],["Loaf.ly",""],["Mad About",""],["Hospitality",""],["Wellness and yoga studio",""],["Mental health charity",""]];
+const types=[["Rise Climbing","climbing centre, gym and café"],["Golden Sparks Nursery","children's nursery"],["Urban Spicy","Indian kitchen"],["Brass Monkey","ice cream makers"],["The Baklava Company","baklava bakery"],["Tongues & Tails","dog bakery and grooming"],["The Garnet Pilates","Pilates studio"],["The Record Label","recording studio"],["Loaf.ly",""],["Hospitality",""],["Wellness and yoga studio",""],["Mental health charity",""]];
 document.getElementById("types").innerHTML=types.map(t=>`<li>${esc(t[0])}${t[1]?`<small>${esc(t[1])}</small>`:""}</li>`).join("");
 
 const quotes=[

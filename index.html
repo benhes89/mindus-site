@@ -178,7 +178,7 @@ blockquote footer{font-size:15px;color:var(--soft)}
 <h2 id="askh">Our ask: pay the businesses by Christmas Eve.</h2>
 <p class="b">On 16 December the businesses at Caxton Works wrote to Galliard asking for a payment by 24 December. We've been shut since October, with no income and the bills still coming. A payment before Christmas would help keep these businesses alive into the new year.</p>
 </div>
-<div class="cd"><b id="xmas">7</b><span>days to Christmas Eve</span></div>
+<div class="cd"><b id="xmas">1</b><span>day to Christmas Eve</span></div>
 </div>
 </section>
 <div class="strap"><p>Answers in <span class="k">arrears</span> our ears.</p></div>
@@ -333,7 +333,7 @@ const pad=n=>String(n).padStart(2,"0");
 const tick=()=>{for(const c of clocks){let s=Math.max(0,Math.floor((Date.now()-c[2])/1000));const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);s%=60;
 document.getElementById(c[1]+"d").textContent=d;document.getElementById(c[1]+"h").textContent=pad(h);document.getElementById(c[1]+"m").textContent=pad(m);document.getElementById(c[1]+"s").textContent=pad(s);}};
 tick();setInterval(tick,1000);
-const xe=document.getElementById("xmas");if(xe){const t=new Date(),x=new Date(2026,11,24);xe.textContent=Math.max(0,Math.ceil((x-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/86400000));if(+xe.textContent===0)xe.nextElementSibling.textContent="It's Christmas Eve";}
+const xe=document.getElementById("xmas");if(xe){const t=new Date(),x=new Date(2026,11,24);const dd=Math.round((x-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/86400000);xe.textContent=Math.abs(dd);if(dd===1)xe.nextElementSibling.textContent="day to Christmas Eve";if(dd===0){xe.textContent="Today";xe.nextElementSibling.textContent="It's Christmas Eve";}else if(dd<0){xe.nextElementSibling.textContent=(dd===-1?"day":"days")+" past our Christmas Eve ask";}}
 const dn=document.getElementById("dayN");if(dn)dn.textContent=Math.floor((Date.now()-clocks[0][2])/86400000);
 
 // Updates: newest first. The first three are pinned; the rest go in the list. Add new ones at the top.
